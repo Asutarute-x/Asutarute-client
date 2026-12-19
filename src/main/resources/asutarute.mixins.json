@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.asutarute.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "priority": 1000,
+  "mixinPriority": 1000,
+  "mixins": [],
+  "client": [
+    "MinecraftMixin",
+    "KeyboardHandlerMixin",
+    "MouseHandlerMixin",
+    "HudMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

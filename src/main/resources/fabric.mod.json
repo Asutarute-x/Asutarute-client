@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "asutarute",
+  "version": "${version}",
+  "name": "Asutarute",
+  "description": "Asutarute: a 2b2t crystal PvP client for Minecraft 26.2.",
+  "authors": [
+    "Asutarute"
+  ],
+  "license": "All Rights Reserved",
+  "environment": "client",
+  "accessWidener": "asutarute.classtweaker",
+  "entrypoints": {
+    "main": [
+      "dev.asutarute.client.AsutaruteClient"
+    ],
+    "client": [
+      "dev.asutarute.client.AsutaruteClient"
+    ]
+  },
+  "mixins": [
+    "asutarute.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

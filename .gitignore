@@ -1,0 +1,17 @@
+.gradle/
+build/
+run/
+out/
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+# 本地参考资料与配置（不发布）
+learning framework/
+cfg/
+.codeartsdoer/
+.security/
+
+# 字体源包（已提取 ttf 到 resources）
+lexend-deca.zip

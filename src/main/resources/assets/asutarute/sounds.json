@@ -1,0 +1,26 @@
+{
+  "gui.hover": {
+    "sounds": [
+      {
+        "name": "asutarute:hover",
+        "stream": false
+      }
+    ]
+  },
+  "gui.click": {
+    "sounds": [
+      {
+        "name": "asutarute:click",
+        "stream": false
+      }
+    ]
+  },
+  "gui.rclick": {
+    "sounds": [
+      {
+        "name": "asutarute:rclick",
+        "stream": false
+      }
+    ]
+  }
+}
