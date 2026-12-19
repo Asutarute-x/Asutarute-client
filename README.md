@@ -1,6 +1,6 @@
 # Asutarute Client
 
-> A Fabric-based Minecraft client shell built for learning and reference, based on the Crk source of Alien and Mio.
+> A Fabric-based Minecraft client shell built for learning and reference, based on the source of Alien and Mio.
 
 ![Java](https://img.shields.io/badge/Java-25-orange)
 ![Minecraft](https://img.shields.io/badge/Minecraft-26.2-green)
@@ -10,7 +10,7 @@
 
 ## Overview
 
-Asutarute Client is a Fabric-based Minecraft client shell created for learning and reference purposes, based on the Crk source of Alien and Mio.
+Asutarute Client is a Fabric-based Minecraft client shell created for learning and reference purposes, based on the source of Alien and Mio.
 
 The current version has no actual gameplay features. Only the UI and interaction layer is implemented:
 
